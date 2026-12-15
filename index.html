@@ -16,8 +16,8 @@
     :root {
       --primary: #0f172a;
       --primary-light: #1e293b;
-      --accent: #2563eb;
-      --accent-hover: #1d4ed8;
+      --accent: #db2777;
+      --accent-hover: #be185d;
       --text: #334155;
       --text-light: #64748b;
       --bg: #f8fafc;
@@ -141,7 +141,7 @@
     /* ========== HERO ========== */
     .hero {
       padding: 140px 0 80px;
-      background: linear-gradient(135deg, #f8fafc 0%, #e0e7ff 100%);
+      background: linear-gradient(135deg, #f8fafc 0%, #fce7f3 100%);
     }
 
     .hero-content {
@@ -221,7 +221,7 @@
       box-shadow: var(--shadow-lg);
       margin: 0 auto;
       display: block;
-      background: #eef2ff;
+      background: #fdf2f8;
       color: var(--text-light);
       font-size: 0.9rem;
       text-align: center;
@@ -240,7 +240,7 @@
       height: 260px;
       border-radius: 50%;
       border: 5px solid white;
-      background: #eef2ff;
+      background: #fdf2f8;
       color: var(--text-light);
       font-size: 0.9rem;
       text-align: center;
@@ -396,8 +396,8 @@
     }
 
     .projects-toc a:hover {
-      background: #e0e7ff;
-      border-color: #c7d2fe;
+      background: #fce7f3;
+      border-color: #fbcfe8;
       color: var(--accent);
     }
 
@@ -422,7 +422,7 @@
       flex-wrap: wrap;
       gap: 8px;
       padding: 12px 12px 0;
-      background: linear-gradient(#f8fafc, #eef2ff);
+      background: linear-gradient(#f8fafc, #fdf2f8);
       border-bottom: 1px solid var(--border);
     }
 
@@ -442,7 +442,7 @@
     }
 
     .tab-button:hover {
-      background: #dbeafe;
+      background: #fce7f3;
       color: var(--primary);
       transform: translateY(-1px);
     }
@@ -456,7 +456,7 @@
       background: white;
       color: var(--primary);
       border-color: var(--border);
-      box-shadow: 0 -2px 0 var(--accent) inset, 0 2px 0 rgba(37, 99, 235, 0.08);
+      box-shadow: 0 -2px 0 var(--accent) inset, 0 2px 0 rgba(219, 39, 119, 0.08);
     }
 
     .tab-button.active::before {
@@ -466,7 +466,7 @@
       right: 10px;
       bottom: -1px;
       height: 3px;
-      background: linear-gradient(90deg, var(--accent), #60a5fa);
+      background: linear-gradient(90deg, var(--accent), #f472b6);
       border-radius: 999px 999px 0 0;
     }
 
@@ -511,7 +511,7 @@
     }
 
     .tag {
-      background: #eff6ff;
+      background: #fdf2f8;
       color: var(--accent);
       font-size: 0.78rem;
       font-weight: 600;
@@ -617,7 +617,7 @@
     }
 
     .timeline-item {
-      background: linear-gradient(180deg, #ffffff 0%, #f9fbff 100%);
+      background: linear-gradient(180deg, #ffffff 0%, #fffafc 100%);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       padding: 24px 28px;
@@ -647,7 +647,7 @@
       margin-top: 12px;
       border: 1px solid var(--border);
       border-radius: 12px;
-      background: linear-gradient(180deg, #f9fbff, #f3f7ff);
+      background: linear-gradient(180deg, #fffafc, #fdf2f8);
       overflow: hidden;
       box-shadow: 0 6px 16px rgba(15, 23, 42, 0.04);
     }
@@ -658,7 +658,7 @@
       padding: 12px 14px 12px 42px;
       font-weight: 700;
       color: var(--primary);
-      background: linear-gradient(180deg, #eef4ff, #ebf2ff);
+      background: linear-gradient(180deg, #fdf2f8, #fce7f3);
       transition: var(--transition);
       position: relative;
       display: flex;
@@ -689,7 +689,7 @@
     }
 
     .course-dropdown summary:hover {
-      background: #e0e7ff;
+      background: #fce7f3;
     }
 
     .course-list {
@@ -705,8 +705,8 @@
 
     /* ========== CONTACT ========== */
     .contact-section {
-      background: #233776;
-      color: #363271;
+      background: #9d174d;
+      color: #831843;
     }
 
     .contact-section .section-title {
@@ -714,7 +714,7 @@
     }
 
     .contact-section .section-subtitle {
-      color: #afb1ea;
+      color: #fbcfe8;
     }
 
     .contact-grid {
@@ -751,7 +751,7 @@
     }
 
     .contact-card a {
-      color: #3b3576;
+      color: #9d174d;
       font-size: 0.95rem;
     }
 
@@ -769,7 +769,7 @@
     }
 
     footer a {
-      color: #93c5fd;
+      color: #f9a8d4;
     }
 
     /* ========== LIGHTBOX ========== */
@@ -883,7 +883,7 @@
       <ul class="nav-links" id="navLinks">
         <!-- <li><a href="#sobre-mi">Sobre mí</a></li> -->
         <li><a href="#education">Educación</a></li>
-        <!-- <li><a href="#habilidades">Habilidades</a></li> -->
+        <li><a href="#habilidades">Habilidades</a></li>
         <li><a href="#proyectos">Proyectos</a></li>
         <li><a href="#contacto" class="nav-cta">Contacto</a></li>
       </ul>
@@ -1024,8 +1024,7 @@
     </div>
   </section>
 
-  <!--
-  ========== HABILIDADES ==========
+  <!-- ========== HABILIDADES ========== -->
   <section id="habilidades" style="background: white;">
     <div class="container">
       <h2 class="section-title">Habilidades técnicas</h2>
@@ -1038,24 +1037,9 @@
           <p class="skill-level">Desktop & Service</p>
         </div>
         <div class="skill-card">
-          <div class="skill-icon">🧮</div>
-          <h4>DAX</h4>
-          <p class="skill-level">Medidas & Columnas</p>
-        </div>
-        <div class="skill-card">
           <div class="skill-icon">🔄</div>
           <h4>Power Query</h4>
           <p class="skill-level">Transformación de datos</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon">🗂️</div>
-          <h4>Modelado de datos</h4>
-          <p class="skill-level">Star Schema</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon">📈</div>
-          <h4>Visualización</h4>
-          <p class="skill-level">Storytelling</p>
         </div>
         <div class="skill-card">
           <div class="skill-icon">📑</div>
@@ -1065,17 +1049,11 @@
         <div class="skill-card">
           <div class="skill-icon">🗃️</div>
           <h4>SQL</h4>
-          <p class="skill-level">Consultas básicas</p>
-        </div>
-        <div class="skill-card">
-          <div class="skill-icon">☁️</div>
-          <h4>Power BI Service</h4>
-          <p class="skill-level">Publicación & Sharing</p>
+          <p class="skill-level">Consultas y joins</p>
         </div>
       </div>
     </div>
   </section>
-  -->
 
   <!-- ========== PROYECTOS ========== -->
   <section id="proyectos">
@@ -1206,14 +1184,316 @@
           <div class="projects-tabs" data-group="powerbi">
             <div class="tabs-header" role="tablist" aria-label="Proyectos de Power BI">
               <button class="tab-button active" type="button" role="tab" aria-selected="true" aria-controls="powerbi-project-1" id="powerbi-tab-1" data-tab="powerbi-project-1">
-                Bicicletas Patito
+                D1 · Pedidos y entregas
               </button>
               <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="powerbi-project-2" id="powerbi-tab-2" data-tab="powerbi-project-2">
-                Metalúrgica Andina
+                D2 · Calidad y paros
+              </button>
+              <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="powerbi-project-3" id="powerbi-tab-3" data-tab="powerbi-project-3">
+                D3 · Producción marzo
+              </button>
+              <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="powerbi-project-4" id="powerbi-tab-4" data-tab="powerbi-project-4">
+                D4 · Producción 3 meses
+              </button>
+              <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="powerbi-project-5" id="powerbi-tab-5" data-tab="powerbi-project-5">
+                D5 · Modelo y DAX
+              </button>
+              <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="powerbi-project-6" id="powerbi-tab-6" data-tab="powerbi-project-6">
+                D6 · Dashboard y publicación
+              </button>
+              <button class="tab-button" type="button" role="tab" aria-selected="false" aria-controls="powerbi-project-7" id="powerbi-tab-7" data-tab="powerbi-project-7">
+                D7 · Bicicletas Patito
               </button>
             </div>
 
             <div class="tab-panel active" id="powerbi-project-1" role="tabpanel" aria-labelledby="powerbi-tab-1">
+              <article class="project-card">
+                <div class="project-header">
+                  <h3>Metalúrgica Andina – Pedidos y Entregas (6 meses)</h3>
+                  <div class="project-meta">
+                    <span class="tag">Power BI</span>
+                    <span class="tag">Visualización</span>
+                    <span class="tag">Segmentadores</span>
+                  </div>
+                  <p class="project-desc">
+                    Primer dashboard del curso con 370 pedidos de enero a junio de 2026. Muestra ingresos, margen y cumplimiento de las entregas, con filtros por fecha, ciudad de destino y categoría.
+                  </p>
+                  <ul class="project-insights">
+                    <li>Ingresos de $1.019.974 con un margen de $429.734 (42 %)</li>
+                    <li>Cuenca concentra el mayor margen: $127.798, casi el 30 % del total</li>
+                    <li>Solo el 36,5 % de los pedidos se entregó a tiempo; el 18,9 % llegó atrasado</li>
+                  </ul>
+                </div>
+
+                <div class="project-body">
+                  <div class="screenshots">
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/d1-pedidos-entregas.jpg" alt="Dashboard de pedidos y entregas" />
+                      <span>Captura 1 – Vista general</span>
+                    </div>
+                  </div>
+
+                  <div class="project-actions">
+                    <a href="https://app.powerbi.com/links/5d-13IrHLu?ctid=9f119962-8c62-431c-a8ef-e7e0a42d11fc&amp;pbi_source=linkShare" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="btn btn-primary">
+                      Ver Dashboard Interactivo
+                    </a>
+                    <a href="Proyectos/Power%20BI/D1-MA-6M%20Pedidos%20y%20Entregas-MGarzon.pbix" class="btn btn-outline">Descargar .pbix</a>
+                  </div>
+                  <p class="publish-note">
+                    <strong>Publish to Web:</strong> La publicación pública está deshabilitada para las cuentas 
+                    de la USFQ, por eso el enlace abre el reporte en Power BI Service con cuenta institucional. 
+                    También se puede descargar el archivo .pbix.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="tab-panel" id="powerbi-project-2" role="tabpanel" aria-labelledby="powerbi-tab-2">
+              <article class="project-card">
+                <div class="project-header">
+                  <h3>Metalúrgica Andina – Calidad y Paros de Producción (3 meses)</h3>
+                  <div class="project-meta">
+                    <span class="tag">Power BI</span>
+                    <span class="tag">Visualización</span>
+                    <span class="tag">Matriz</span>
+                  </div>
+                  <p class="project-desc">
+                    Dashboard de calidad y paros con 285 registros de producción de tres meses. Compara unidades defectuosas, tiempo de paro y niveles de calidad por línea, turno y categoría.
+                  </p>
+                  <ul class="project-insights">
+                    <li>Se produjeron 71.224 unidades con 2,9 % de defectuosas y 3.455 minutos de paro</li>
+                    <li>La Línea 1 en el turno de la mañana es la que más paro acumula (540 min)</li>
+                    <li>En Bisagras, la mitad de los registros está en nivel crítico de calidad</li>
+                  </ul>
+                </div>
+
+                <div class="project-body">
+                  <div class="screenshots">
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/d2-calidad-paros.jpg" alt="Dashboard de control y paros de producción" />
+                      <span>Captura 1 – Vista general</span>
+                    </div>
+                  </div>
+
+                  <div class="project-actions">
+                    <a href="https://app.powerbi.com/links/EHN-pBZrrm?ctid=9f119962-8c62-431c-a8ef-e7e0a42d11fc&amp;pbi_source=linkShare&amp;bookmarkGuid=0b225a7b-3af2-4e4f-8d7f-be131a54facf" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="btn btn-primary">
+                      Ver Dashboard Interactivo
+                    </a>
+                    <a href="Proyectos/Power%20BI/D2-MA-3M%20Calidad%20y%20Paros%20de%20Producci%C3%B3n-MGarzon.pbix" class="btn btn-outline">Descargar .pbix</a>
+                  </div>
+                  <p class="publish-note">
+                    <strong>Publish to Web:</strong> La publicación pública está deshabilitada para las cuentas 
+                    de la USFQ, por eso el enlace abre el reporte en Power BI Service con cuenta institucional. 
+                    También se puede descargar el archivo .pbix.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="tab-panel" id="powerbi-project-3" role="tabpanel" aria-labelledby="powerbi-tab-3">
+              <article class="project-card">
+                <div class="project-header">
+                  <h3>Metalúrgica Andina – Informe de Producción de Marzo</h3>
+                  <div class="project-meta">
+                    <span class="tag">Power BI</span>
+                    <span class="tag">Power Query</span>
+                    <span class="tag">Limpieza de datos</span>
+                  </div>
+                  <p class="project-desc">
+                    Limpieza de la tabla de producción de marzo con Power Query (textos, fechas en cuatro formatos, duplicados y búsqueda en el catálogo) y un informe de tres páginas: producción, calidad y paros y costos.
+                  </p>
+                  <ul class="project-insights">
+                    <li>Se limpiaron 95 registros a 90 y se produjeron 22.934 unidades</li>
+                    <li>43 de los 90 registros (48 %) quedaron en nivel crítico de calidad</li>
+                    <li>Los engranajes concentran el 62 % del costo producido ($54.323 de $87.842)</li>
+                  </ul>
+                </div>
+
+                <div class="project-body">
+                  <div class="screenshots">
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/d3-produccion.jpg" alt="Página de producción de marzo" />
+                      <span>Captura 1 – Producción</span>
+                    </div>
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/d3-calidad.jpg" alt="Página de calidad de marzo" />
+                      <span>Captura 2 – Calidad</span>
+                    </div>
+                  </div>
+
+                  <div class="project-actions">
+                    <a href="https://app.powerbi.com/links/5TgRCtsPft?ctid=9f119962-8c62-431c-a8ef-e7e0a42d11fc&amp;pbi_source=linkShare" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="btn btn-primary">
+                      Ver Dashboard Interactivo
+                    </a>
+                    <a href="Proyectos/Power%20BI/D3-MA-Informe%20Produccion-Marzo-MGarzon.pbix" class="btn btn-outline">Descargar .pbix</a>
+                  </div>
+                  <p class="publish-note">
+                    <strong>Publish to Web:</strong> La publicación pública está deshabilitada para las cuentas 
+                    de la USFQ, por eso el enlace abre el reporte en Power BI Service con cuenta institucional. 
+                    También se puede descargar el archivo .pbix.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="tab-panel" id="powerbi-project-4" role="tabpanel" aria-labelledby="powerbi-tab-4">
+              <article class="project-card">
+                <div class="project-header">
+                  <h3>Metalúrgica Andina – Informe de Producción</h3>
+                  <div class="project-meta">
+                    <span class="tag">Power BI</span>
+                    <span class="tag">DAX</span>
+                    <span class="tag">Power Query</span>
+                  </div>
+                  <p class="project-desc">
+                    Informe de producción de una empresa metalúrgica con páginas de resumen, producción, calidad 
+                    y paros y costos. Permite filtrar por fecha, línea, turno y categoría para ver unidades 
+                    producidas, defectos, tiempo de paro y costos.
+                  </p>
+                  <ul class="project-insights">
+                    <li>Los engranajes representan el 69 % del costo total producido ($176.940 de $258.068)</li>
+                    <li>La Línea 3 tiene la mayor cantidad de registros en nivel crítico de calidad</li>
+                    <li>Se detectaron 16 turnos problemáticos (más de 3 % de defectuosas y más de 30 min de paro)</li>
+                  </ul>
+                </div>
+
+                <div class="project-body">
+                  <div class="screenshots">
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/ma-powerbi-produccion.jpg" alt="Página de producción del informe" />
+                      <span>Captura 1 – Producción</span>
+                    </div>
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/ma-powerbi-calidad.jpg" alt="Página de calidad del informe" />
+                      <span>Captura 2 – Calidad</span>
+                    </div>
+                  </div>
+
+                  <div class="project-actions">
+                    <!-- CAMBIAR: Link de visualización del dashboard en Power BI Service -->
+                    <a href="https://app.powerbi.com/links/oK14lsrUM3?ctid=9f119962-8c62-431c-a8ef-e7e0a42d11fc&amp;pbi_source=linkShare" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="btn btn-primary">
+                      Ver Dashboard Interactivo
+                    </a>
+                    <!-- CAMBIAR: Link de descarga del archivo .pbix -->
+                    <a href="Proyectos/Power%20BI/D4-MA-Informe%20Produccion-3M-MGarzon.pbix" class="btn btn-outline">Descargar .pbix</a>
+                  </div>
+
+                  <p class="publish-note">
+                    <!-- CAMBIAR: Explicación de Publish to Web si deseas dar más contexto -->
+                    <strong>Publish to Web:</strong> La publicación pública está deshabilitada para las cuentas 
+                    de la USFQ, por eso el enlace abre el reporte en Power BI Service con cuenta institucional. 
+                    También se puede descargar el archivo .pbix.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="tab-panel" id="powerbi-project-5" role="tabpanel" aria-labelledby="powerbi-tab-5">
+              <article class="project-card">
+                <div class="project-header">
+                  <h3>Metalúrgica Andina – Modelo Estrella y Medidas DAX</h3>
+                  <div class="project-meta">
+                    <span class="tag">Power BI</span>
+                    <span class="tag">Modelado</span>
+                    <span class="tag">DAX</span>
+                    <span class="tag">KPIs</span>
+                  </div>
+                  <p class="project-desc">
+                    Modelo estrella con dos tablas de hechos (producción y paros) y cuatro dimensiones, unido por seis relaciones uno a varios. Sobre él se construyeron medidas DAX y KPIs con CALCULATE, IF e inteligencia de tiempo.
+                  </p>
+                  <ul class="project-insights">
+                    <li>La planta cumple la meta con 2,87 % de defectuosas, pero la Línea 3 no (3,27 %)</li>
+                    <li>La Línea 3 pierde más tiempo: 65,52 minutos de paro por cada mil unidades, y empeoró cada mes</li>
+                    <li>La Línea 3 concentra 11 de los 16 turnos problemáticos</li>
+                  </ul>
+                </div>
+
+                <div class="project-body">
+                  <div class="screenshots">
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/d5-paros-costos.jpg" alt="Página de paros y costos con el modelo estrella" />
+                      <span>Captura 1 – Paros y costos</span>
+                    </div>
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/d5-parte6.jpg" alt="Página Parte 6 con medidas DAX y KPIs" />
+                      <span>Captura 2 – Parte 6</span>
+                    </div>
+                  </div>
+
+                  <div class="project-actions">
+                    <a href="https://app.powerbi.com/links/aSfkWvl5E-?ctid=9f119962-8c62-431c-a8ef-e7e0a42d11fc&amp;pbi_source=linkShare" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="btn btn-primary">
+                      Ver Dashboard Interactivo
+                    </a>
+                    <a href="Proyectos/Power%20BI/D5-MA-Informe%20Parte%206-MGarzon.pbix" class="btn btn-outline">Descargar .pbix</a>
+                  </div>
+                  <p class="publish-note">
+                    <strong>Publish to Web:</strong> La publicación pública está deshabilitada para las cuentas 
+                    de la USFQ, por eso el enlace abre el reporte en Power BI Service con cuenta institucional. 
+                    También se puede descargar el archivo .pbix.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="tab-panel" id="powerbi-project-6" role="tabpanel" aria-labelledby="powerbi-tab-6">
+              <article class="project-card">
+                <div class="project-header">
+                  <h3>Metalúrgica Andina – Dashboard de Decisión y Publicación</h3>
+                  <div class="project-meta">
+                    <span class="tag">Power BI</span>
+                    <span class="tag">DAX</span>
+                    <span class="tag">Power BI Service</span>
+                  </div>
+                  <p class="project-desc">
+                    Dashboard de una página pensado para que la gerente de planta decida a qué línea y turno enviar al equipo de mejora. Excluye 5 registros con fecha por confirmar y fue publicado en Power BI Service.
+                  </p>
+                  <ul class="project-insights">
+                    <li>Sin los registros por confirmar, la planta tiene 2,85 % de defectuosas, dentro de la meta del 3 %</li>
+                    <li>La Línea 3 en el turno de la noche es la más crítica: 3,78 % de defectuosas</li>
+                    <li>La falla mecánica es la causa que más tiempo cuesta: 1.790 minutos de paro</li>
+                  </ul>
+                </div>
+
+                <div class="project-body">
+                  <div class="screenshots">
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/d6-dashboard.jpg" alt="Dashboard de porcentaje de defectuosas" />
+                      <span>Captura 1 – Dashboard</span>
+                    </div>
+                    <div class="screenshot" onclick="openLightbox(this)">
+                      <img src="Imagenes/d6-dax.jpg" alt="Página de medidas DAX" />
+                      <span>Captura 2 – Medidas DAX</span>
+                    </div>
+                  </div>
+
+                  <div class="project-actions">
+                    <a href="https://app.powerbi.com/links/TBAVzfB_KB?ctid=9f119962-8c62-431c-a8ef-e7e0a42d11fc&amp;pbi_source=linkShare" 
+                       target="_blank" 
+                       rel="noopener noreferrer" 
+                       class="btn btn-primary">
+                      Ver Dashboard Interactivo
+                    </a>
+                    <a href="Proyectos/Power%20BI/D6-MA-Informe%20Dashboard%20y%20Publicaci%C3%B3n-MGarzon.pbix" class="btn btn-outline">Descargar .pbix</a>
+                  </div>
+                  <p class="publish-note">
+                    <strong>Publish to Web:</strong> La publicación pública está deshabilitada para las cuentas 
+                    de la USFQ, por eso el enlace abre el reporte en Power BI Service con cuenta institucional. 
+                    También se puede descargar el archivo .pbix.
+                  </p>
+                </div>
+              </article>
+            </div>
+            <div class="tab-panel" id="powerbi-project-7" role="tabpanel" aria-labelledby="powerbi-tab-7">
               <article class="project-card">
                 <div class="project-header">
                   <h3>Bicicletas Patito – Ventas, Devoluciones y Fidelización</h3>
@@ -1269,60 +1549,6 @@
               </article>
             </div>
 
-            <div class="tab-panel" id="powerbi-project-2" role="tabpanel" aria-labelledby="powerbi-tab-2">
-              <article class="project-card">
-                <div class="project-header">
-                  <h3>Metalúrgica Andina – Informe de Producción</h3>
-                  <div class="project-meta">
-                    <span class="tag">Power BI</span>
-                    <span class="tag">DAX</span>
-                    <span class="tag">Power Query</span>
-                  </div>
-                  <p class="project-desc">
-                    Informe de producción de una empresa metalúrgica con páginas de resumen, producción, calidad 
-                    y paros y costos. Permite filtrar por fecha, línea, turno y categoría para ver unidades 
-                    producidas, defectos, tiempo de paro y costos.
-                  </p>
-                  <ul class="project-insights">
-                    <li>Los engranajes representan el 69 % del costo total producido ($176.940 de $258.068)</li>
-                    <li>La Línea 3 tiene la mayor cantidad de registros en nivel crítico de calidad</li>
-                    <li>Se detectaron 16 turnos problemáticos (más de 3 % de defectuosas y más de 30 min de paro)</li>
-                  </ul>
-                </div>
-
-                <div class="project-body">
-                  <div class="screenshots">
-                    <div class="screenshot" onclick="openLightbox(this)">
-                      <img src="Imagenes/ma-powerbi-produccion.jpg" alt="Página de producción del informe" />
-                      <span>Captura 1 – Producción</span>
-                    </div>
-                    <div class="screenshot" onclick="openLightbox(this)">
-                      <img src="Imagenes/ma-powerbi-calidad.jpg" alt="Página de calidad del informe" />
-                      <span>Captura 2 – Calidad</span>
-                    </div>
-                  </div>
-
-                  <div class="project-actions">
-                    <!-- CAMBIAR: Link de visualización del dashboard en Power BI Service -->
-                    <a href="https://app.powerbi.com/links/oK14lsrUM3?ctid=9f119962-8c62-431c-a8ef-e7e0a42d11fc&amp;pbi_source=linkShare" 
-                       target="_blank" 
-                       rel="noopener noreferrer" 
-                       class="btn btn-primary">
-                      Ver Dashboard Interactivo
-                    </a>
-                    <!-- CAMBIAR: Link de descarga del archivo .pbix -->
-                    <a href="Proyectos/Power%20BI/D4-MA-Informe%20Produccion-3M-MGarzon.pbix" class="btn btn-outline">Descargar .pbix</a>
-                  </div>
-
-                  <p class="publish-note">
-                    <!-- CAMBIAR: Explicación de Publish to Web si deseas dar más contexto -->
-                    <strong>Publish to Web:</strong> La publicación pública está deshabilitada para las cuentas 
-                    de la USFQ, por eso el enlace abre el reporte en Power BI Service con cuenta institucional. 
-                    También se puede descargar el archivo .pbix.
-                  </p>
-                </div>
-              </article>
-            </div>
           </div>
         </div>
       </div>
